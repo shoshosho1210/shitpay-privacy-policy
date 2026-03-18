@@ -1,0 +1,1 @@
+# shitpay-privacy-policy
